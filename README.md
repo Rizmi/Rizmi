@@ -36,4 +36,8 @@
 <img height="175em" src="https://github-readme-stats.vercel.app/api?username=Rizmi&show_icons=true&bg_color=0d1117&title_color=58a6ff&icon_color=3fb950&text_color=c9d1d9&border_color=30363d" alt="Rizmi's GitHub stats" />
 <img height="175em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rizmi&layout=compact&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9&border_color=30363d" alt="Rizmi's Top Languages" />
 
+<br />
+
+<img src="https://streak-stats.demolab.com?user=Rizmi&background=0d1117&border=30363d&stroke=30363d&ring=58a6ff&fire=3fb950&currStreakNum=f0f6fc&sideNums=f0f6fc&currStreakLabel=58a6ff&sideLabels=8b949e&dates=8b949e" alt="Rizmi's GitHub streak & contributions" />
+
 </div>
