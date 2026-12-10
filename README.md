@@ -19,9 +19,9 @@
 ```ini
 [rizmi@linux ~]$ cat ~/.config/focus.conf
 
-> OS & Environment  :: Linux · Open Source · Shell Scripting
-> Code & Web        :: Python · HTML · CSS · JavaScript
-> AI & Automation   :: Exploring LLMs, Agents & Smart Workflows
+> Environment       :: Open Source
+> Dev               :: Python · Web
+> AI & Automation   :: LLMs, Agents & Smart Workflows
 > Current Mode      :: Learning by building, breaking & fixing
 ```
 
