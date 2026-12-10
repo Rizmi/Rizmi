@@ -4,14 +4,6 @@
 
 <br />
 
-### About
-
-- Exploring **Python**, **Web development**, and **AI**
-- Interested in **Open Source** and **Linux**
-- Learning by building small projects and experimenting
-
----
-
 ### Tools & Interests
 
 <div align="center">
